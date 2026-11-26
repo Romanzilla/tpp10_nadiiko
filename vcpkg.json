@@ -1,0 +1,9 @@
+{
+  "name": "tpp8-nadiiko",
+  "version-string": "1.0.0",
+  "description": "Лабораторна робота №8 (Варіант 18): Робота з БД через ORM (sqlite_orm + SQLite)",
+  "dependencies": [
+    "sqlite3",
+    "sqlite-orm"
+  ]
+}
